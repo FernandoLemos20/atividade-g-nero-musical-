@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Seleção de Gênero Musical</title>
+  <script src="script.js" defer></script>
+  <style>
+    #resultado {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h2>Escolha seu Gênero Musical Preferido</h2>
+
+  <p>Digite o número correspondente ao gênero musical:</p>
+  <ul>
+    <li>1 - Rock</li>
+    <li>2 - Pop</li>
+    <li>3 - Hip Hop</li>
+    <li>4 - Eletrônica</li>
+    <li>5 - Jazz</li>
+    <li>6 - Clássica</li>
+  </ul>
+
+  <input type="number" id="opcao" placeholder="Digite um número de 1 a 6">
+  <button onclick="selecionarGenero()">Selecionar</button>
+
+  <p id="resultado"></p>
+</body>
+</html>
